@@ -1,0 +1,8 @@
+{
+  "network": "arbitrum-sepolia",
+  "contract": "vending-machine",
+  "contract_address": "0xa0aed1edb68143c2db6269251fb30d4a13f5bb21",
+  "transaction_hash": "0x38558a87b97e26d535516d4e698e1fa974229e1216413f6cb51473152522eea5",
+  "rpc_url": "https://sepolia-rollup.arbitrum.io/rpc",
+  "deployment_time": "2025-08-20T12:51:34Z"
+}
